@@ -1,0 +1,20 @@
+%timeit sum(range(1000))
+
+
+from pathlib import Path
+import sys
+ROOT = Path.cwd().parent if Path.cwd().name == 'notebooks' else Path.cwd()
+sys.path.insert(0, str(ROOT / 'src'))
+from task1 import main as task1_main
+task1_main()
+
+
+from task2 import convert_employee_files, fetch_users
+convert_employee_files()
+fetch_users()
+
+
+from task3 import numpy_analysis, pandas_analysis
+numpy_analysis()
+pandas_analysis()
+

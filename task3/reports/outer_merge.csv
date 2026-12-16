@@ -1,0 +1,6 @@
+department,headcount,average_salary,maximum_salary,head,budget
+Finance,1.0,90000.0,90000.0,Ms. Lakshmi,600000
+HR,2.0,54000.0,60000.0,Ms. Priya,400000
+IT,3.0,67666.66666666667,75000.0,Mr. Raj,900000
+Legal,,,,Mr. Anand,250000
+Sales,2.0,56000.0,60000.0,Mr. Kumar,500000
